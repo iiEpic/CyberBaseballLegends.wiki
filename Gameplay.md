@@ -23,10 +23,10 @@
 
 #### Encounter Phase
 - If the hitter has a **higher contact stat** than the pitchers **control stat**, hitter makes contact with the pitch
-	- If the hitter has a **lower contact stat** than the pitchers **control stat**, that's an out
-	- If the hitter's contact stat **matches** the pitchers control stat, that is a **strike**.
-		- If three strikes, record an out and continue the post-encounter phases
-		- If less than three strikes, record the strike and continue the post-encounter phases
+- If the hitter has a **lower contact stat** than the pitchers **control stat**, that's an out
+- If the hitter's contact stat **matches** the pitchers control stat, that is a **strike**.
+    - If three strikes, record an out and continue the post-encounter phases
+    - If less than three strikes, record the strike and continue the post-encounter phases
 
 #### Second Event Phase
 - Play any event cards
