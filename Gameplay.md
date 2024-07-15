@@ -6,6 +6,10 @@
 - Place your **First Batter** in the **Batters Box** on the play field
 - Place your **Second Batter** in the **On-deck Circle** on the play field
 
+### Turn-based
+- The batter will take their turn first for each phase and then the opponent will take their turn for that phase
+- Once both players have taken their turns for a phase, you may move onto the next phase
+
 ### Start your at-bat
 - Draw a card from your deck
 
