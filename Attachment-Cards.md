@@ -24,23 +24,39 @@ There are currently **2** types of attachment cards
 ### Multi-Use
 - As the name implies, these are multiple time use cards. The card will specify how long it last. It may last an entire at-bat or **3** pitches.
 
+## What are Special Abilities
+TBD
+
+## Rarity
+*As of July 15th, 2024*
+
+The following rarities are in the game:
+- Common
+- Rare
+- Epic
+- Legendary
+
 ## Available attachment cards
 *As of July 14th, 2024*
 
 How to read the information below:
 - Name of Card
 	- Brief description of the card
-	- What the card does (stat wise)
+     - What the card does (stat wise)
+	     - Special ability would go here
 	- Type of attachment
+    - Rarity
 
 ### The following Attachment Cards are currently in the game:
  - Pine Tar
 	 - Gives the batter more grip on the bat!
 	 - Adds **+1** contact to the batter for this pitch
 	 - Single-Use
+     - Common
  - Rosin Bag
 	 - Gives the pitcher more grip on the ball!
 	 - Adds **+1** control to the pitcher for this pitch.
 	 - Single-Use
+     - Common
 
 > Written with [StackEdit](https://stackedit.io/).
