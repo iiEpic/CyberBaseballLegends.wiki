@@ -6,7 +6,7 @@
 - Place your **First Batter** in the **Batters Box** on the play field
 - Place your **Second Batter** in the **On-deck Circle** on the play field
 
-### Gameplay
+### Start your at-bat
 - Draw a card from your deck
 
 #### Attachment Phase
