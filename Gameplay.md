@@ -10,7 +10,7 @@
 - Draw a card from your deck
 
 #### Attachment Phase
-- Play any attachment cards
+- Play any attachment or field cards
 
 #### First Event Phase
 - Play any event cards
