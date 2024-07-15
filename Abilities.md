@@ -30,5 +30,6 @@ Abilities take effect as soon as they met their activation criteria
 *As of July 15th, 2024*
 
 ### Double Play
+- Conditional
 - If a runner is on first and the pitchers control is **3 or more higher** than the batters contact, the hitter grounds out into a **double play.**
 > Written with [StackEdit](https://stackedit.io/).
