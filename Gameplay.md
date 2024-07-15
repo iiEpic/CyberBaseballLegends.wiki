@@ -16,10 +16,10 @@
 - Play any event cards
 
 #### Discard Phase
-- When discarding a card, you may add **1** to your player **for this turn only**
-	- Player may discard **0-2** cards at this time
-		- If pitching, add **1** to either their **Stamina** or **Control**
-		- If hitting, add **1** to either their **Contact** or **Power**
+- For each card discarded, you may add **1** to your player **for this turn only**
+	- Player may only discard **0-2** cards at this time for a maximum of **2** bonus stat points
+	- If pitching, add **1** to either their **Stamina** or **Control**
+	- If hitting, add **1** to either their **Contact** or **Power**
 
 #### Encounter Phase
 - If the hitter has a **higher contact stat** than the pitchers **control stat**, hitter makes contact with the pitch
@@ -35,7 +35,7 @@
 - Move any players around the bases based on the outcome of the at-bat
 - Remove any **single-use** cards
 - Reduce the pitchers **Stamina** stat by **1**
-		- If at **zero** (or below), replace the pitcher with another before proceeding
+    - If at **zero** (or below), replace the pitcher with another before proceeding
 - Any cards used, should be placed in the **Discard Pile**
 
 ### Information
