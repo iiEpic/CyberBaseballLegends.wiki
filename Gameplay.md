@@ -44,7 +44,10 @@
 
 ### Information
 - A **deck** consists of **30** total cards
-	- A maximum of **6** duplicates may be in a deck
+	- Common Cards: No-limit of cards in deck, up to **6** duplicates
+	- Rare Cards: Limit of **10** in deck, up to **3** duplicates
+	- Epic Cards: Limit of **5** in deck, up to **2** duplicates
+	- Legendary Cards: Limit of **3** in deck, **no duplicates**
 - The player must only have **7 cards maximum** in their hand after the end of any at-bat
 	- Any discarded cards after the at-bat **do not** go to towards the players stats
 - If the player runs of cards, the player must shuffle their **Discard Pile** and place it back in the play area to **draw from again**
